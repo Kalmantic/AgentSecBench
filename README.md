@@ -2,7 +2,7 @@
 
 **A Benchmark Framework for Evaluating Security Tools in the Age of Agentic Development**
 
-*By Akash Mahajan (Appsecco), Kashi KS (Kalmantic Labs), Thiyagarajan M (Kalmantic Labs), Subho Halder (MatterSec)*
+*By Akash Mahajan (Appsecco), Kashi KS (Kalmantic), Thiyagarajan M (Kalmantic), Subho Halder (MatterSec)*
 
 No standardized benchmark exists to compare AI-powered security tools against traditional scanners, or against the new attack surfaces that agentic development introduces. AgentSecBench fills that gap, specifically for **coding agents and web application agents**.
 
@@ -149,3 +149,7 @@ MIT
   note={Draft v0.1}
 }
 ```
+
+---
+
+Built by [Kalmantic](https://www.kalmantic.com): Kalmantic is an applied AI lab that studies the work AI can do, builds tools that do it reliably, and publishes open research; teams use our tools or engage us to solve their applied AI problems.
